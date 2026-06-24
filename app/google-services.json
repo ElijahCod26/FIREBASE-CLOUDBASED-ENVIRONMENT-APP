@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "707865604801",
+    "project_id": "myapplication-f8718",
+    "storage_bucket": "myapplication-f8718.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:707865604801:android:20bd4b7bfda2d39f75da40",
+        "android_client_info": {
+          "package_name": "com.example.Elijah"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDEg6rBK3y8b3MYRGtGaFqW_EJMXirsK8Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:707865604801:android:ce384ee9f95bf9bf75da40",
+        "android_client_info": {
+          "package_name": "com.example.Elijah2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDEg6rBK3y8b3MYRGtGaFqW_EJMXirsK8Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
